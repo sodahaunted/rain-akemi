@@ -1,7 +1,8 @@
 body {
-    background-image: url(images/nighy_city_pixel.webp);
+    background-image: url(https://i.pinimg.com/736x/8b/af/9e/8baf9ea65325086a9f8d3527a3c08061.jpg);
     background-size: cover;
     background-attachment: fixed;
+    background-color: #07010e;
 }
 .style {
     display: flex;
@@ -13,16 +14,40 @@ body {
 .content {
     display: flex;
     flex-direction: column;
-    background-color: #cbd8ff;
-    padding: 5px;
+    background-color: #f1eff3;
+    padding: 2px;
     width: 750px;
     height: 700px;
-    border: 3px solid #7b7cb8;
+    border: 5px groove #705b8f;
+    color:#45478e;
 }
 .box {
-    background-color: azure;
-    padding: 10px;
-    width: 750px;
+    background-color: rgba(240, 230, 255, 0);
+    padding: 0px 5px 3px 5px;
+    width: 425px;
+}
+.border {
+    display: flex;
+    padding: 6px;
+    margin: 0;
+    width: 1;
+    height: 16px;
+    background-color: #705b8f;
+    border: ridge 1px;
+    justify-content: space-between;
+    font-variant:small-caps;
+}
+.label {
+    color:#f3efff;
+    padding: 0;
+    margin: 0;
+    font-weight: 500;
+    font-size: 14px;
+}
+.close {
+    background-color:#f3efff84;
+    padding: 0px 5px 0px 10px;
+    border: outset 1px;
 }
 p {
     padding: 3px;
@@ -34,13 +59,18 @@ input {
 h1 {
     font-weight: 600;
     font-style: italic;
-    font-size: 75px;
-    color:#7b94e6;
-    margin: 10px;
-    text-align: center;
+    text-decoration: underline;
+    font-size: 55px;
+    color:#786494;
+    margin: 0px 0px 0px 8px;
+    font-variant-caps: all-small-caps;
 }
 img {
     text-align: center;
     justify-content: center;
     display: flex;
+    border:#d5c4e8 ridge 3px;
+}
+br {
+    user-select: none;
 }
