@@ -96,7 +96,6 @@ body {
 
 .overlay-text:hover {
     opacity: 20%;
-    opacity: 0%;
     user-select: none;
 }
 
