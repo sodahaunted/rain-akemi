@@ -4,6 +4,7 @@ body {
     background-attachment: fixed;
     background-color: #07010e;
 }
+
 .style {
     display: flex;
     align-items: center;
@@ -11,51 +12,109 @@ body {
     flex-direction: column;
     margin: 20px;
 }
+
 .content {
     display: flex;
     flex-direction: column;
     background-color: #f1eff3;
-    padding: 2px;
+    padding: 2px 5px 2px 5px;
     width: 750px;
-    height: 700px;
-    border: 5px groove #705b8f;
+    height: 1;
+    border: 5px groove #1c1623;
     color:#45478e;
 }
+
 .box {
     background-color: rgba(240, 230, 255, 0);
-    padding: 0px 5px 3px 5px;
-    width: 425px;
+    padding: 0px 5px 0px 5px;
+    width: 1;
 }
+
 .border {
     display: flex;
-    padding: 6px;
-    margin: 0;
+    padding: 5px;
+    margin: 3px 0px 0px 0px;
     width: 1;
-    height: 16px;
-    background-color: #705b8f;
+    height: 20px;
+    background-color: #352250;
     border: ridge 1px;
     justify-content: space-between;
     font-variant:small-caps;
 }
+
 .label {
     color:#f3efff;
     padding: 0;
     margin: 0;
     font-weight: 500;
-    font-size: 14px;
+    font-size: 17px;
 }
+
 .close {
     background-color:#f3efff84;
-    padding: 0px 5px 0px 10px;
-    border: outset 1px;
+    padding: 0px 9px 0px 10px;
+    border: #ddc8fc outset 1px;
+    color:#391263;
 }
+
+.close:hover {
+    cursor: pointer;
+}
+
+.close:active {
+    border: #ece0ff inset 1px;
+    background-color: #f3efff4e;
+}
+
+.image-card {
+  position: relative;
+  display: inline-block;
+}
+
+.image-card img {
+  display: block;
+  max-width: 744px;
+  height: auto;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-95%, +150%);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 10px;
+  background-color: #6c5d7d;
+  font-size: 14px;
+  font-weight: 200;
+  border: #3c2d4f inset 2px;
+  opacity: 90%;
+  max-width: 350px;
+}
+
+.overlay-text:hover {
+    opacity: 20%;
+    opacity: 0%;
+    user-select: none;
+}
+
+.overlay-text:active {
+    opacity: 95%;
+}
+
 p {
     padding: 3px;
     opacity: 100%;
+    margin: 1px;
+    font-size: 14px;
 }
+
 input {
     font-family: Monaco;
 }
+
 h1 {
     font-weight: 600;
     font-style: italic;
@@ -63,14 +122,16 @@ h1 {
     font-size: 55px;
     color:#786494;
     margin: 0px 0px 0px 8px;
-    font-variant-caps: all-small-caps;
+    padding: 0;
+    letter-spacing: 4px;
 }
+
 img {
-    text-align: center;
-    justify-content: center;
     display: flex;
     border:#d5c4e8 ridge 3px;
+    user-select: none;
 }
+
 br {
     user-select: none;
 }
