@@ -1,8 +1,42 @@
+@font-face {
+  font-family: 'EBGaramond';
+  src: url('assets/fonts/EBGaramond/EBGaramond-Italic-VariableFont_wght.ttf') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Instrument_Serif';
+  src: url('assets/fonts/Instrument_Serif/InstrumentSerif-Regular.ttf') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Micro5';
+  src: url('assets/fonts/Micro_5/Micro5-Regular.ttf') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'UncialAntiqua';
+  src: url('assets/fonts/UncialAntiqua/UncialAntiqua-Regular.ttf') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 body {
     background-image: url(https://i.pinimg.com/736x/8b/af/9e/8baf9ea65325086a9f8d3527a3c08061.jpg);
     background-size: cover;
     background-attachment: fixed;
     background-color: #07010e;
+    margin: 0;
+    padding: 0;
 }
 
 .style {
@@ -23,6 +57,24 @@ body {
     border: 4px solid #442269;
     color:#45478e;
     filter: drop-shadow(0px 0px 15px #1c020c);
+}
+
+.navbar {
+    background-color: #34223e;
+    color:#d5c4e8;
+    margin: 0;
+    padding: 0px;
+    height: 1;
+    user-select: none;
+}
+
+a {
+    color: #a390b9;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }
 
 .box {
@@ -106,6 +158,20 @@ body {
     opacity: 95%;
 }
 
+input {
+    font-family: Monaco;
+}
+
+h1 {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 45px;
+    text-decoration: underline;
+    color:#786494;
+    margin: 8px 0px 10px 5px;
+    padding: 3px;
+    letter-spacing: 4px;
+}
+
 p {
     padding: 3px;
     opacity: 100%;
@@ -113,27 +179,16 @@ p {
     font-size: 14px;
 }
 
-input {
-    font-family: Monaco;
-}
-
-h1 {
-    font-weight: 600;
-    font-style: italic;
-    text-decoration: underline;
-    font-size: 55px;
-    color:#786494;
-    margin: 0px 0px 0px 8px;
-    padding: 0;
-    letter-spacing: 4px;
-}
-
 img {
     display: flex;
-    border:#d5c4e8 ridge 3px;
+    border:#d5c4e8 ridge 5px;
     user-select: none;
 }
 
 br {
     user-select: none;
+}
+
+mark {
+    background-color: #786494;
 }
