@@ -37,6 +37,7 @@ body {
     background-color: #07010e;
     margin: 0;
     padding: 0;
+    overflow-y: scroll;
 }
 
 .style {
@@ -98,7 +99,7 @@ a:hover {
     background-color: #412b60;
     border: ridge 1px;
     justify-content: space-between;
-    font-variant:small-caps;
+    font-variant: small-caps;
 }
 
 .label {
@@ -112,8 +113,8 @@ a:hover {
 
 .close {
     background-color:#f3efff84;
-    padding: 0px 9px 0px 10px;
-    border: #ddc8fc outset 1px;
+    padding: 0px 10px 0px 8px;
+    border: #ddc8fc outset 2px;
     color:#391263;
     user-select: none;
 }
@@ -168,6 +169,7 @@ a:hover {
     color:#f4edf9;
     background-image: url(https://i.pinimg.com/736x/e2/e4/9e/e2e49e9c9195ee136feb1ef9546a04fd.jpg);
     background-size: cover;
+    margin-top: 5px;
     height: 150px;
     border:#9f8bb7 ridge 5px;
 }
@@ -177,12 +179,26 @@ a:hover {
     border: #a894c05b groove 3px;
     margin: 3px;
     padding: 3px;
-    font-size: 20px;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif
 }
 
 .blog_post {
     margin: 5px 5px 10px 5px;
+    text-transform:capitalize;
+    
+}
+
+.blog_post p {
+    margin: 0;
+    padding: 0;
+}
+
+.blog_text p {
+    font-size: 16px;
+    padding: 12px;
+    line-height: 1.4;
+    color: #705a7c;
 }
 
 input {
