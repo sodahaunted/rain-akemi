@@ -79,6 +79,7 @@ a:hover {
 }
 
 .intro {
+    display: flex;
     background-color: rgba(240, 230, 255, 0);
     padding: 0px 5px 0px 0px;
     width: 1;
@@ -117,6 +118,24 @@ a:hover {
     user-select: none;
 }
 
+button {
+    padding: 0px 10px 0px 8px;
+    border: #ffffff outset 2px;
+    color:#391263;
+    user-select: none;
+    padding: 2px 10px 2px 10px;
+    font-family: 'EBGaramond';
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+button:active {
+    border: #ffffff inset 2px;
+    background-color: #07010e16;
+}
+
 .close {
     background-color:#f3efff84;
     padding: 0px 10px 0px 8px;
@@ -144,30 +163,24 @@ a:hover {
   
 }
 
-.overlay-text {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-95%, +150%);
-  color: white;
-  text-align: center;
-  margin: 0;
-  padding: 10px;
-  background-color: #6c5d7d;
-  font-size: 14px;
-  font-weight: 200;
-  border: #3c2d4f inset 2px;
-  opacity: 90%;
-  max-width: 350px;
+.dual-column {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 0;
+    padding-bottom: 8px;
 }
 
-.overlay-text:hover {
-    opacity: 20%;
-    user-select: none;
+.archive_link {
+    background-size: cover;
+    width: 300px;
+    height: 150px;
+    filter: hue-rotate(1280deg);
+    border: #d7d4da groove 4px;
 }
 
-.overlay-text:active {
-    opacity: 95%;
+.archive-desc {
+    border: groove 2px;
+    text-align: center;
 }
 
 .blog_banner {
@@ -229,6 +242,10 @@ h2 {
     margin: 3px 0px 0px 5px;
     padding: 3px;
     letter-spacing: 0;
+}
+
+h3 {
+    margin: 12px;
 }
 
 p {
