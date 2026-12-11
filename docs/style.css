@@ -118,7 +118,7 @@ a:hover {
     user-select: none;
 }
 
-button {
+button, .button {
     padding: 0px 10px 0px 8px;
     border: #ffffff outset 2px;
     color:#391263;
@@ -127,11 +127,11 @@ button {
     font-family: 'EBGaramond';
 }
 
-button:hover {
+button:hover, .button:hover {
     cursor: pointer;
 }
 
-button:active {
+button:active, .button:active {
     border: #ffffff inset 2px;
     background-color: #07010e16;
 }
