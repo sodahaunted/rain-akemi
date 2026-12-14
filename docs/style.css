@@ -259,6 +259,8 @@ p {
     display: flex;
     border:#8a6caa solid 3px;
     user-select: none;
+    margin-bottom: 3px;
+    margin-right: 6px;
 }
 
 .blinkie {
